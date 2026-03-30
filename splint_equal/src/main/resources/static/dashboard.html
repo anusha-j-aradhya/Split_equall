@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splint Equal - Expense Splitter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💰 Splint Equal</h1>
+            <p>Add expense, split equally, track payments</p>
+        </header>
+        
+        <!-- Create Expense Form -->
+        <form id="expenseForm">
+            <div class="form-group">
+                <label for="name">Expense Name</label>
+                <input type="text" id="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="subtotal">Subtotal Amount ($)</label>
+                <input type="number" id="subtotal" step="0.01" min="0" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="tax">Tax (%)</label>
+                <input type="number" id="tax" step="0.01" min="0" value="0">
+            </div>
+            
+            <div class="form-group">
+                <label for="tip">Tip (%)</label>
+                <input type="number" id="tip" step="0.01" min="0" value="0">
+            </div>
+            
+            <div class="form-group">
+                <label>Items</label>
+                <div id="itemsList"></div>
+                <button type="button" class="add-btn" onclick="addItem()">+ Add Item</button>
+            </div>
+            
+            <div class="form-group">
+                <label>Friends/People (for equal split)</label>
+                <div id="friendsList"></div>
+                <button type="button" class="add-btn" onclick="addFriend()">+ Add Friend</button>
+            </div>
+            
+            <div id="calculations">
+                Grand Total: $<span id="grandTotal">0.00</span> | Per Person: $<span id="perPerson">0.00</span>
+            </div>
+            
+            <button type="submit">Create Expense &amp; Split</button>
+        </form>
+        
+        <!-- Expenses List -->
+        <div class="expenses-list">
+            <h2>Your Expenses</h2>
+            <div id="expensesList">
+                <p>No expenses yet. Create one above!</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

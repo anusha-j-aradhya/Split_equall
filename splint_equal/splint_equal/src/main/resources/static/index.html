@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Splitwise - Fixed & Improved</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>Mini Splitwise</h1>
+           
+        </header>
+
+        <!-- Users -->
+        <div class="section">
+            <h2>👥 Add Friends</h2>
+            <div class="input-group">
+                <input type="text" id="friendName" placeholder="Friend name (Enter to add)" aria-label="Friend name">
+                <button onclick="addUser()">Add Friend</button>
+            </div>
+            <div id="usersList" class="list-group"></div>
+        </div>
+
+        <!-- Items -->
+        <div class="section">
+            <h2>🍔 Add Items</h2>
+            <div class="input-row">
+                <input type="text" id="itemName" placeholder="Item name">
+                <input type="number" id="itemPrice" placeholder="Price $" step="0.01" min="0">
+                <button onclick="addItem()">Add Item</button>
+            </div>
+            <div id="itemsList" class="list-group"></div>
+        </div>
+
+        <!-- Tax/Tip & Clear -->
+        <div class="section">
+            <h3>💰 Tax & Tip</h3>
+            <div class="input-row">
+                <input type="number" id="taxPercent" placeholder="Tax % (e.g. 8.5)" step="0.1" min="0" value="0">
+                <input type="number" id="tipPercent" placeholder="Tip % (e.g. 15)" step="0.1" min="0" value="0">
+                <button onclick="clearAll()">Clear All</button>
+            </div>
+        </div>
+
+        <!-- Mode Toggle -->
+        <div class="section mode-section">
+            <h3>⚖️ Split Mode</h3>
+            <div class="mode-toggle">
+                <input type="radio" id="equalMode" name="splitMode" value="equal" checked>
+                <label for="equalMode">Equal Split</label>
+                <input type="radio" id="dutchMode" name="splitMode" value="dutch">
+                <label for="dutchMode">Dutch (Exact Items)</label>
+            </div>
+        </div>
+
+        <!-- Assignments (Dutch only) -->
+        <div id="assignmentsSection" class="section" style="display: none;">
+            <h3>📋 Assign Items to Friends</h3>
+            <div class="assign-grid">
+                <div id="assignmentHeader" class="assign-header"></div>
+                <div id="assignmentRows"></div>
+            </div>
+        </div>
+
+        <!-- Results - Always visible -->
+        <div id="resultsSection" class="section results-section">
+            <h2>📊 Split Results</h2>
+            <div id="totalSummary" class="total-breakdown"></div>
+            <div id="resultsList" class="list-group"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,16 @@
+splint\splint_equal\repository\ExpenseItemAssignmentRepository.class
+splint\splint_equal\controller\AuthController.class
+splint\splint_equal\repository\FriendRepository.class
+splint\splint_equal\service\ExpenseService.class
+splint\splint_equal\SplintEqualApplication.class
+splint\splint_equal\service\UserService.class
+splint\splint_equal\entity\User.class
+splint\splint_equal\config\SecurityConfig.class
+splint\splint_equal\controller\ExpenseController.class
+splint\splint_equal\entity\Expense.class
+splint\splint_equal\entity\ExpenseItemAssignment.class
+splint\splint_equal\repository\UserRepository.class
+splint\splint_equal\entity\Item.class
+splint\splint_equal\entity\Friend.class
+splint\splint_equal\repository\ExpenseRepository.class
+splint\splint_equal\repository\ItemRepository.class

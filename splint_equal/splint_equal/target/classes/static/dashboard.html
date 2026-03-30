@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Splitwise - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard container">
+        <header>
+            <h1>Mini Splitwise Dashboard</h1>
+            <button id="logoutBtn">Logout</button>
+        </header>
+
+        <div class="section">
+            <h2>New Expense</h2>
+            <input type="text" id="sessionId" placeholder="Session ID (auto-generated)" readonly>
+            <button onclick="generateSession()">New Session</button>
+            <br><br>
+            <input type="number" id="totalAmount" placeholder="Total Bill Amount" step="0.01">
+            <div class="mode-toggle">
+                <input type="radio" id="equalMode" name="mode" value="EQUAL" checked>
+                <label for="equalMode">Equal Split</label>
+                <input type="radio" id="dutchMode" name="mode" value="DUTCH">
+                <label for="dutchMode">Dutch Mode</label>
+            </div>
+            <button onclick="createExpense()">Create Expense</button>
+        </div>
+
+        <div id="friendsSection" class="section" style="display: none;">
+            <h3>Add Friends</h3>
+            <input type="text" id="friendName" placeholder="Friend name">
+            <button onclick="addFriend()">Add Friend</button>
+            <div id="friendsList" class="list-group"></div>
+        </div>
+
+        <div id="itemsSection" class="section" style="display: none;">
+            <h3>Add Items</h3>
+            <input type="text" id="itemName" placeholder="Item name">
+            <input type="number" id="itemPrice" placeholder="Price" step="0.01">
+            <button onclick="addItem()">Add Item</button>
+            <div id="itemsList" class="list-group"></div>
+        </div>
+
+        <div id="assignmentSection" class="section" style="display: none;" >
+            <h3>Assign Items (Dutch mode only)</h3>
+            <select id="friendSelect"></select>
+            <select id="itemSelect"></select>
+            <button onclick="assignItem()">Assign</button>
+        </div>
+
+        <div id="summarySection" class="section" style="display: none;">
+            <h3>Split Summary</h3>
+            <div id="summaryList" class="list-group"></div>
+            <button onclick="recalculate()">Recalculate</button>
+            <button onclick="clearAll()">New Expense</button>
+        </div>
+    </div>
+<script src="script-complete.js"></script>
+</body>
+</html>
+

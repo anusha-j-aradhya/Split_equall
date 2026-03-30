@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 2.5em;
+}
+
+form {
+  background-color: #111111;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 8px rgba(255,255,255,0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #cccccc;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #333333;
+  border-radius: 5px;
+  background-color: #222222;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #666666;
+  box-shadow: 0 0 5px rgba(255,255,255,0.3);
+}
+
+button {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #333333;
+}
+
+.add-btn {
+  background-color: #444444;
+  width: 100%;
+}
+
+.expenses-list {
+  background-color: #111111;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.expense-item {
+  background-color: #222222;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #666666;
+}
+
+.status-paid {
+  color: #4CAF50;
+}
+
+.status-unpaid {
+  color: #f44336;
+}
+
+#calculations {
+  background-color: #000;
+  padding: 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.items-list, .friends-list {
+  margin-top: 10px;
+}
+
+.item-row, .friend-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #333;
+  margin-bottom: 5px;
+  border-radius: 3px;
+}
+
+.remove-btn {
+  background-color: #f44336;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  h1 {
+    font-size: 2em;
+  }
+}
